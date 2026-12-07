@@ -11,7 +11,7 @@ window.INVITE_CONFIG = {
   eventTime: Date.UTC(2026, 11, 19, 6, 0, 0),
 
   /* Background music (path is relative to html/index.html) */
-  musicSrc: 'music/background-music.mp3',
+  musicSrc: '../music/background-music.mp3',
   musicVolume: 0.6,            // 0 (silent) to 1 (full)
 
   /* How long (ms) to wait before removing the cover from the page */
